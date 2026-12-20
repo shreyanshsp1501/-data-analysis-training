@@ -27,7 +27,7 @@ print("t_statistic:", t_statistic)
 print("p_value:", p_value)
 
 
-Decision based on 0.05 significance level
+# Decision based on 0.05 significance level
 
 if p_value < 0.05:
     print("Reject H0")
