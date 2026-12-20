@@ -35,7 +35,7 @@ def get_grade(marks):
 # Adding Grade column
 df["Grade"] = df["Marks"].apply(get_grade)
 
-Showing first 5 records
+# Showing first 5 records
 print(df.head())
 
 # Counting grades
