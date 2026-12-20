@@ -24,7 +24,7 @@ print(df)
 
 print(df[["north","south","east","west"]].agg(["sum","mean","min","max","count"]))
  
-# bar chart
+bar chart
  
 regions = ["north", "south", "east", "west"]
 sales = [120,100,80,90]
