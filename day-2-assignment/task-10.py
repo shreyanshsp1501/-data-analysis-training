@@ -1,0 +1,11 @@
+import plotly.express as px
+stocks = px.data.stocks()
+fig = px.line(
+    stocks,
+    x="date",
+    y=["GOOG", "AAPL", "AMZN"],
+    title="Stock Prices Over Time"
+)
+
+fig.update_xaxes(rangeslider_visible=True)
+fig.show()
