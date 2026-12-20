@@ -17,7 +17,7 @@ df["Marks"] = np.clip(
     np.round(30 + 5 * df["Study_Hours"]+ 0.2 * df["Attendance"]+ np.random.normal(0, 6, n)),0,100).astype(int)
 
 
-# Task 10: One Sample t-Test
+# Task 10: One Sample t-Test...
 
 # Performing t-test..
 
