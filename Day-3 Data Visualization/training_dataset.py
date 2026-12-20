@@ -39,7 +39,7 @@ plt.show()
  
 
  
-# grouped barchart
+grouped barchart
 
 jan =[120,100,80,90]
 feb =[135,110,95,100]
