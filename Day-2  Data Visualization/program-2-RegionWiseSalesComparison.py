@@ -13,5 +13,5 @@ plt.title("Region-wise sales comparison")
 plt.xlabel(" Regions")
 plt.ylabel("Sales (Rs.)")
 
-# show chart 
+# show chart ..
 plt.show()
