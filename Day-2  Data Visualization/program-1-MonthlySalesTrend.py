@@ -20,5 +20,5 @@ plt.ylabel("Sales (Rs.)")
 # Show grid
 plt.grid(True)
 
-# Display chart
-plt.show()
+# Display chart..
+plt.show().
