@@ -12,7 +12,7 @@ sales = [25000, 30000, 28000, 35000, 40000, 45000]
 # Create line chart
 plt.plot(months, sales, marker="o", color="blue")
 
-# Add titles and labels
+# Add titles and labels.
 plt.title("Monthly Sales Trend")
 plt.xlabel("Months")
 plt.ylabel("Sales (Rs.)")
