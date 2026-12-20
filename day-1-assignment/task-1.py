@@ -20,7 +20,7 @@ df["Marks"] = np.clip(
 ).astype(int)
 
 
-# Task 1: Creating a grading function
+Task 1: Creating a grading function
 
 def get_grade(marks):
     if marks >= 75:
