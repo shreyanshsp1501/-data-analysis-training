@@ -5,4 +5,4 @@ if num1 % 2 == 0:
 else:
     print(num1, "is an odd number.")
 
-print("===== learning statement =====")
+print("===== learning statement =====").
