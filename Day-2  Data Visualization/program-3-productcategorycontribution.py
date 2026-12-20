@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-# Product categories
+Product categories
 categories = ["Electronics", "Clothing", "Grocery", "Furniture", "Sports"]
 
 sales = [45000, 30000, 20000, 15000, 10000]
