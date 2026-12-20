@@ -32,7 +32,7 @@ def get_grade(marks):
     else:
         return "F"
 
-Adding Grade column
+# Adding Grade column
 df["Grade"] = df["Marks"].apply(get_grade)
 
 # Showing first 5 records
