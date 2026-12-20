@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 regions = ["North", "South", "East", "West","Central"]
 sales = [50000, 60000, 55000, 70000, 65000]
  
-#   create bar chart 
+#   create bar chart ..
 plt.bar (regions, sales, color="skyblue")
 
 # add titles and labels
