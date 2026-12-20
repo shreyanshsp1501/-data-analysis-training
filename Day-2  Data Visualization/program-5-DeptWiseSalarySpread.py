@@ -8,7 +8,7 @@ Finance_salary = [40000, 45000, 50000, 55000, 60000]
 salary_data = [IT_salary, HR_salary, Finance_salary]
 
 
-Set the size of the figure.
+# Set the size of the figure.
 
 plt.figure(figsize=(8, 5))
 plt.boxplot(
