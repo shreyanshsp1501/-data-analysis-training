@@ -19,7 +19,7 @@ df["Marks"] = np.clip(
 
 # Task 10: One Sample t-Test
 
-# Performing t-test
+# Performing t-test..
 
 t_statistic, p_value = stats.ttest_1samp(df["Marks"], 60)
 
