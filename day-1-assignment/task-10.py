@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-# Creating the dataset
+# Creating the dataset..
 
 np.random.seed(42)
 n = 40
