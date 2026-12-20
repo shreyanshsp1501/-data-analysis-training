@@ -4,11 +4,11 @@
 
 import matplotlib.pyplot as plt
 
-Store employee salary data
+# Store employee salary data
 salaries = [25000, 30000, 35000, 38000, 40000, 42000,
             48000, 50000, 52000, 55000, 60000, 65000, 70000]
 
-# Set the size of the figure
+# Set the size of the figure..
 plt.figure(figsize=(8, 5))
 
 # Create a histogram
